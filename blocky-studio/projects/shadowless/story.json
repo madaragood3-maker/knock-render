@@ -1,0 +1,9074 @@
+{
+ "audio": "audio/shadowless.wav",
+ "names": [],
+ "sfx": [],
+ "endHoldFrames": 32,
+ "shots": [
+  {
+   "id": "01_arrive",
+   "cue": 0,
+   "set": "nightField",
+   "setParams": {
+    "ground": {
+     "dark": "#a8845a",
+     "light": "#e2c48e",
+     "straw": "#c8a468",
+     "strawCount": 500,
+     "repeat": 40
+    },
+    "houses": {
+     "z": -140,
+     "count": 22,
+     "spanX": 320,
+     "wall": "#d8c4a0",
+     "roof": "#9a7048",
+     "window": "#2a2a30",
+     "windowGain": 1.0,
+     "lit": 0.0,
+     "seed": 5,
+     "height": [
+      9,
+      15
+     ]
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -2
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.5,
+      6
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 2,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -1.2,
+      -12
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       7,
+       6.5,
+       18
+      ],
+      "target": [
+       -9.5,
+       4.2,
+       -2
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       7,
+       6.5,
+       18
+      ],
+      "target": [
+       -1.5,
+       4.2,
+       -2
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       5,
+       6.0,
+       6
+      ],
+      "target": [
+       -1.5,
+       4.2,
+       -2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "02_noon",
+   "cue": 3,
+   "set": "nightField",
+   "setParams": {
+    "ground": {
+     "dark": "#a8845a",
+     "light": "#e2c48e",
+     "straw": "#c8a468",
+     "strawCount": 500,
+     "repeat": 40
+    },
+    "houses": {
+     "z": -140,
+     "count": 22,
+     "spanX": 320,
+     "wall": "#d8c4a0",
+     "roof": "#9a7048",
+     "window": "#2a2a30",
+     "windowGain": 1.0,
+     "lit": 0.0,
+     "seed": 5,
+     "height": [
+      9,
+      15
+     ]
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -2
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 4,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      0.0,
+      -0.045
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.4,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.6159999999999997,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "03_see",
+   "cue": 5,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -3,
+      0
+     ],
+     "yaw": 165,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 8,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4.5,
+       5.4,
+       14
+      ],
+      "target": [
+       -1,
+       4.3,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.1275,
+       5.1855,
+       10.49
+      ],
+      "target": [
+       -1,
+       4.3,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 26,
+     "area": [
+      -8,
+      -10,
+      8,
+      -34
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 3,
+     "walk": 0.15,
+     "speed": 0.1,
+     "walkDir": 180,
+     "bothWays": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "04_feet",
+   "cue": 10,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      }
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "elder",
+     "pos": [
+      1.4,
+      -4.3
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.4,
+       1.2,
+       4.2
+      ],
+      "target": [
+       0.1,
+       1.3,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.635,
+       1.205,
+       3.79
+      ],
+      "target": [
+       0.1,
+       1.3,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 16,
+     "area": [
+      -8,
+      -9,
+      8,
+      -22
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 7
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 1.84
+    }
+   ]
+  },
+  {
+   "id": "05_welcome",
+   "cue": 12,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -0.2,
+      -3.6
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 13,
+       "v": "dotSmile"
+      }
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "hostMan",
+     "pos": [
+      2.7,
+      -3.2
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 14,
+       "v": "happyArcs"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "hostWoman",
+     "pos": [
+      -3.0,
+      -3.4
+     ],
+     "yaw": 160,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 14,
+       "v": "dotSmile"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "boy",
+     "pos": [
+      1.2,
+      -6
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 14,
+       "v": "happyArcs"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       2.8,
+       4.4,
+       7.9
+      ],
+      "target": [
+       -6.2,
+       3.9,
+       -3.6
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       2.8,
+       4.4,
+       7.9
+      ],
+      "target": [
+       -0.2,
+       3.9,
+       -3.6
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.7199999999999998,
+       4.2700000000000005,
+       4.91
+      ],
+      "target": [
+       -0.2,
+       3.9,
+       -3.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 34,
+     "area": [
+      -8,
+      -8,
+      8,
+      -30
+     ],
+     "facing": 0,
+     "mood": "cheer",
+     "cheer": 0.55,
+     "seed": 5
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -6
+    },
+    {
+     "type": "pop_soft",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "06_said",
+   "cue": 15,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      0,
+      -5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 18,
+       "v": "happyArcs"
+      }
+     ],
+     "talk": [
+      15,
+      18
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.4,
+       4.8,
+       3.0
+      ],
+      "target": [
+       0,
+       4.7,
+       -5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.6159999999999999,
+       4.794,
+       2.52
+      ],
+      "target": [
+       0,
+       4.7,
+       -5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 14,
+     "area": [
+      -7,
+      -9,
+      7,
+      -22
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 9
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "07_guest",
+   "cue": 17,
+   "set": "kitchen",
+   "setParams": {
+    "chairs": [],
+    "table": null
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060e",
+     "horizon": "#0b1122",
+     "gradientHeight": 0.5,
+     "haze": "#0b1122",
+     "hazeHeight": 0.05,
+     "cloudLight": "#0b1122",
+     "cloudDark": "#04060e",
+     "cloudCover": 0.0,
+     "cloudScale": 1.0,
+     "cloudSeed": 1
+    },
+    "fog": {
+     "color": "#d8cdb8",
+     "density": 0.004
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#efe4d2",
+      "ground": "#9a8a74",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff0dc",
+      "intensity": 1.7,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     3,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -4
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 18,
+       "v": "nervous"
+      }
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "hostWoman",
+     "pos": [
+      2.4,
+      -4.6
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 18,
+       "v": "happyArcs"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "hostMan",
+     "pos": [
+      5.2,
+      -3.8
+     ],
+     "yaw": 190,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 18,
+       "v": "happyArcs"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.4000000000000004,
+       4.4,
+       8.5
+      ],
+      "target": [
+       0.8,
+       3.9,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.4240000000000004,
+       4.2700000000000005,
+       5.25
+      ],
+      "target": [
+       0.8,
+       3.9,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        2.7,
+        -8.0
+       ],
+       "size": [
+        11,
+        0.4,
+        3.2
+       ],
+       "color": "#b88c52"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.0,
+        1.3,
+        -9.3
+       ],
+       "size": [
+        0.4,
+        2.6,
+        0.4
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.0,
+        1.3,
+        -6.7
+       ],
+       "size": [
+        0.4,
+        2.6,
+        0.4
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.0,
+        1.3,
+        -9.3
+       ],
+       "size": [
+        0.4,
+        2.6,
+        0.4
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.0,
+        1.3,
+        -6.7
+       ],
+       "size": [
+        0.4,
+        2.6,
+        0.4
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -3.6,
+        3.1,
+        -8.0
+       ],
+       "size": [
+        0.7,
+        0.4
+       ],
+       "color": "#e8dcc0"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -1.2,
+        3.1,
+        -8.0
+       ],
+       "size": [
+        0.7,
+        0.4
+       ],
+       "color": "#e8dcc0"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        1.2,
+        3.1,
+        -8.0
+       ],
+       "size": [
+        0.7,
+        0.4
+       ],
+       "color": "#e8dcc0"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        3.6,
+        3.1,
+        -8.0
+       ],
+       "size": [
+        0.7,
+        0.4
+       ],
+       "color": "#e8dcc0"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "08_laugh",
+   "cue": 19,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.2,
+      -3
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 20,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      0.04,
+      0.0
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "hostMan",
+     "pos": [
+      2.2,
+      -3.4
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       2.8,
+       4.4,
+       8.3
+      ],
+      "target": [
+       4.8,
+       3.9,
+       -3.2
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       2.8,
+       4.4,
+       8.3
+      ],
+      "target": [
+       -0.2,
+       3.9,
+       -3.2
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.3199999999999996,
+       4.2700000000000005,
+       5.3100000000000005
+      ],
+      "target": [
+       -0.2,
+       3.9,
+       -3.2
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 30,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 30,
+     "area": [
+      -8,
+      -8,
+      8,
+      -28
+     ],
+     "facing": 0,
+     "mood": "cheer",
+     "cheer": 0.9,
+     "seed": 11
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "09_walk",
+   "cue": 21,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.5,
+      -1.5
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -1.5,
+      -18
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4.5,
+       5.6,
+       8
+      ],
+      "target": [
+       -1.5,
+       4.0,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.2,
+       5.6,
+       -6
+      ],
+      "target": [
+       -1.5,
+       4.0,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 24,
+     "area": [
+      -8,
+      -8,
+      8,
+      -30
+     ],
+     "facing": 0,
+     "mood": "cheer",
+     "cheer": 0.5,
+     "seed": 13,
+     "walk": 0.25,
+     "speed": 0.12,
+     "walkDir": 180,
+     "bothWays": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "10_shade",
+   "cue": 22,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -6
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -2.0,
+      -19
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "shade",
+     "pos": [
+      1.4,
+      -6.4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      1.4,
+      -19.4
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       8.5,
+       5.4,
+       4
+      ],
+      "target": [
+       -0.3,
+       4.2,
+       -12
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       7.2,
+       5.4,
+       -4
+      ],
+      "target": [
+       -0.3,
+       4.2,
+       -12
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 20,
+     "area": [
+      -8,
+      -10,
+      8,
+      -32
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 15
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 0
+    },
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "11_alone",
+   "cue": 24,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "sky": {
+     "top": "#5f9be0",
+     "horizon": "#cfe4f8",
+     "gradientHeight": 0.45,
+     "haze": "#e8eef6",
+     "hazeHeight": 0.06,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#b8c4d8",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 4
+    },
+    "fog": {
+     "color": "#dbe7f3",
+     "density": 0.0045
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#dfeaff",
+      "ground": "#b09a78",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#fff0d8",
+      "intensity": 2.4,
+      "from": [
+       0.55,
+       0.6,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.2,
+      -4
+     ],
+     "yaw": 40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 25,
+       "v": "blank"
+      }
+     ],
+     "look": [
+      0.05,
+      0.02
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "shade",
+     "pos": [
+      2.0,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 25,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.6,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -2.2,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.9360000000000002,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -2.2,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 60,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "12_night",
+   "cue": 26,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#4a4a5c",
+     "wallDark": "#2a2a38",
+     "roofColor": "#3a3040",
+     "roofDark": "#241c2c",
+     "lit": 0.2
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#5a6aa8",
+      "ground": "#10131f",
+      "intensity": 1.1
+     },
+     "key": {
+      "color": "#b9c9ff",
+      "intensity": 1.8,
+      "from": [
+       0.25,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       5,
+       6.5,
+       14
+      ],
+      "target": [
+       -8,
+       4.5,
+       -10
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       5,
+       6.5,
+       14
+      ],
+      "target": [
+       0,
+       4.5,
+       -10
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.325,
+       6.11,
+       9.32
+      ],
+      "target": [
+       0,
+       4.5,
+       -10
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    },
+    {
+     "type": "clock_tick",
+     "at": 6,
+     "gain": -8
+    },
+    {
+     "type": "whoosh_air",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "13_heard",
+   "cue": 27,
+   "set": "kitchen",
+   "setParams": {
+    "chairs": [],
+    "table": null
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060e",
+     "horizon": "#0b1122",
+     "gradientHeight": 0.5,
+     "haze": "#0b1122",
+     "hazeHeight": 0.05,
+     "cloudLight": "#0b1122",
+     "cloudDark": "#04060e",
+     "cloudCover": 0.0,
+     "cloudScale": 1.0,
+     "cloudSeed": 1
+    },
+    "fog": {
+     "color": "#0a0e1c",
+     "density": 0.007
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#27325a",
+      "ground": "#101018",
+      "intensity": 0.6
+     },
+     "key": {
+      "color": "#ffbb78",
+      "intensity": 1.3,
+      "from": [
+       0.35,
+       0.55,
+       0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     3,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      -0.05,
+      0.02
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.19999999999999996,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.392,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "14_under",
+   "cue": 29,
+   "set": "kitchen",
+   "setParams": {
+    "chairs": [],
+    "table": null
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060e",
+     "horizon": "#0b1122",
+     "gradientHeight": 0.5,
+     "haze": "#0b1122",
+     "hazeHeight": 0.05,
+     "cloudLight": "#0b1122",
+     "cloudDark": "#04060e",
+     "cloudCover": 0.0,
+     "cloudScale": 1.0,
+     "cloudSeed": 1
+    },
+    "fog": {
+     "color": "#0a0e1c",
+     "density": 0.007
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#27325a",
+      "ground": "#101018",
+      "intensity": 0.6
+     },
+     "key": {
+      "color": "#ffbb78",
+      "intensity": 1.3,
+      "from": [
+       0.35,
+       0.55,
+       0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     3,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.2,
+      -4.2
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 31,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.5,
+       0.9,
+       6
+      ],
+      "target": [
+       -2,
+       2.0,
+       -3.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.29,
+       0.966,
+       5.448
+      ],
+      "target": [
+       -2,
+       2.0,
+       -3.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -2.0,
+        0.08,
+        -3.0
+       ],
+       "size": [
+        3.4,
+        0.1,
+        2.6
+       ],
+       "color": "#ff8a40",
+       "glow": 1.6
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drip",
+     "at": 3,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "15_whisper",
+   "cue": 32,
+   "set": "kitchen",
+   "setParams": {
+    "chairs": [],
+    "table": null
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060e",
+     "horizon": "#0b1122",
+     "gradientHeight": 0.5,
+     "haze": "#0b1122",
+     "hazeHeight": 0.05,
+     "cloudLight": "#0b1122",
+     "cloudDark": "#04060e",
+     "cloudCover": 0.0,
+     "cloudScale": 1.0,
+     "cloudSeed": 1
+    },
+    "fog": {
+     "color": "#0a0e1c",
+     "density": 0.007
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#27325a",
+      "ground": "#101018",
+      "intensity": 0.6
+     },
+     "key": {
+      "color": "#ffbb78",
+      "intensity": 1.3,
+      "from": [
+       0.35,
+       0.55,
+       0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     3,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 34,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      0.05,
+      0.02
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.6,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.204,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 90,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 1.84
+    }
+   ]
+  },
+  {
+   "id": "16_name",
+   "cue": 35,
+   "set": "kitchen",
+   "setParams": {
+    "chairs": [],
+    "table": null
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060e",
+     "horizon": "#0b1122",
+     "gradientHeight": 0.5,
+     "haze": "#0b1122",
+     "hazeHeight": 0.05,
+     "cloudLight": "#0b1122",
+     "cloudDark": "#04060e",
+     "cloudCover": 0.0,
+     "cloudScale": 1.0,
+     "cloudSeed": 1
+    },
+    "fog": {
+     "color": "#0a0e1c",
+     "density": 0.007
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#27325a",
+      "ground": "#101018",
+      "intensity": 0.6
+     },
+     "key": {
+      "color": "#ffbb78",
+      "intensity": 1.3,
+      "from": [
+       0.35,
+       0.55,
+       0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     3,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.1,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.854,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "17_down",
+   "cue": 36,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#4a4a5c",
+     "wallDark": "#2a2a38",
+     "roofColor": "#3a3040",
+     "roofDark": "#241c2c",
+     "lit": 0.2
+    }
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#5a6aa8",
+      "ground": "#10131f",
+      "intensity": 1.1
+     },
+     "key": {
+      "color": "#b9c9ff",
+      "intensity": 1.8,
+      "from": [
+       0.25,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.5,
+      2
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 38,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -1.5,
+      -16
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       5,
+       7.2,
+       12
+      ],
+      "target": [
+       -1.5,
+       4.2,
+       -6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.5,
+       6.5,
+       -2
+      ],
+      "target": [
+       -1.5,
+       4.2,
+       -6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "18_found",
+   "cue": 39,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.2,
+      3
+     ],
+     "yaw": 175,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 41,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.5,
+       6.4,
+       18
+      ],
+      "target": [
+       0,
+       3.6,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.1174999999999997,
+       5.854,
+       12.93
+      ],
+      "target": [
+       0,
+       3.6,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      -10,
+      -3,
+      -5,
+      -13
+     ],
+     "facing": 90,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 21
+    },
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      5,
+      -3,
+      10,
+      -13
+     ],
+     "facing": 270,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 22
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "gain": -6
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "19_ring",
+   "cue": 42,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4,
+       16,
+       12
+      ],
+      "target": [
+       0,
+       2.0,
+       -9
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.4000000000000004,
+       11.45,
+       5.175
+      ],
+      "target": [
+       0,
+       2.0,
+       -9
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      -11,
+      -2,
+      -5,
+      -14
+     ],
+     "facing": 90,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 21
+    },
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      5,
+      -2,
+      11,
+      -14
+     ],
+     "facing": 270,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 22
+    },
+    {
+     "palette": "fire",
+     "count": 12,
+     "area": [
+      -8,
+      -13,
+      8,
+      -18
+     ],
+     "facing": 0,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 23
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "20_stare",
+   "cue": 45,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      -3.9,
+      -6.2
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 46,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "hostMan",
+     "pos": [
+      -1.3,
+      -6
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 46,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "hostWoman",
+     "pos": [
+      1.3,
+      -6
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 46,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "boy",
+     "pos": [
+      3.9,
+      -6.2
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 46,
+       "v": "worried"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.5,
+       4.8,
+       10.5
+      ],
+      "target": [
+       0,
+       4.2,
+       -6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.683,
+       4.7532,
+       9.213000000000001
+      ],
+      "target": [
+       0,
+       4.2,
+       -6
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 60,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 14,
+     "area": [
+      -9,
+      -9,
+      9,
+      -16
+     ],
+     "facing": 0,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 25
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "21_elder",
+   "cue": 47,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      0,
+      -5.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 49,
+       "v": "smug"
+      }
+     ],
+     "talk": [
+      47,
+      55
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.3,
+       4.8,
+       2.5
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.922,
+       4.794,
+       2.02
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      -7,
+      -9,
+      7,
+      -16
+     ],
+     "facing": 0,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 27
+    }
+   ],
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "22_shadows",
+   "cue": 49,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.8,
+       9.5,
+       3.5
+      ],
+      "target": [
+       0,
+       2.6,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.41999999999999993,
+       5.015,
+       -3.9750000000000005
+      ],
+      "target": [
+       0,
+       2.6,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drip",
+     "at": 5,
+     "gain": -8
+    },
+    {
+     "type": "pop_soft_in",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "23_sold",
+   "cue": 51,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      0.4,
+      -5.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      }
+     ],
+     "talk": [
+      51,
+      55
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.1,
+       4.8,
+       2.5
+      ],
+      "target": [
+       0.4,
+       4.7,
+       -5.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.71,
+       4.794,
+       2.02
+      ],
+      "target": [
+       0.4,
+       4.7,
+       -5.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      -7,
+      -9,
+      7,
+      -16
+     ],
+     "facing": 0,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 27
+    }
+   ],
+   "sfx": [
+    {
+     "type": "money",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "24_nofear",
+   "cue": 53,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      0,
+      -5.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 55,
+       "v": "dotSmile"
+      }
+     ],
+     "talk": [
+      53,
+      55
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.8,
+       4.8,
+       2.5
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.052000000000000046,
+       4.794,
+       2.02
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 90,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      -7,
+      -9,
+      7,
+      -16
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 29
+    }
+   ],
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "25_saw",
+   "cue": 56,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -3,
+      -3
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      }
+     ],
+     "look": [
+      0.0,
+      0.045
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.8,
+       4.8,
+       5.0
+      ],
+      "target": [
+       -3,
+       4.7,
+       -3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.1720000000000002,
+       4.794,
+       4.52
+      ],
+      "target": [
+       -3,
+       4.7,
+       -3
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "riser_burst",
+     "at": 0,
+     "lead": 0.6,
+     "gain": -6
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "26_moves",
+   "cue": 57,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 59,
+       "v": "hollowShock"
+      }
+     ],
+     "contactShadow": 0.9
+    },
+    {
+     "character": "shade",
+     "pos": [
+      -3.0,
+      -4.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 59,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -1.4,
+      -6.2
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       0.7999999999999998,
+       4.4,
+       9
+      ],
+      "target": [
+       -8.2,
+       3.9,
+       -4
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       0.7999999999999998,
+       4.4,
+       9
+      ],
+      "target": [
+       -2.2,
+       3.9,
+       -4
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.6800000000000002,
+       4.2700000000000005,
+       5.62
+      ],
+      "target": [
+       -2.2,
+       3.9,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "27_runs",
+   "cue": 61,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "shade",
+     "pos": [
+      -1.6,
+      -5.2
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "runLeaning",
+       "at": -100
+      }
+     ],
+     "to": [
+      -0.2,
+      -8.0
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       5.5,
+       4.8,
+       3.5
+      ],
+      "target": [
+       -0.8,
+       3.6,
+       -6.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.4,
+       4.6,
+       -0.5
+      ],
+      "target": [
+       -0.8,
+       3.6,
+       -6.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sound": "whoosh",
+   "sfx": [
+    {
+     "type": "whoosh_short",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "28_jumps",
+   "cue": 62,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "shade",
+     "pos": [
+      0,
+      -8.6
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "armsUp",
+       "word": 0
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.4,
+       1.2,
+       4
+      ],
+      "target": [
+       0,
+       3.4,
+       -8.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.1696,
+       1.5432,
+       2.0343999999999998
+      ],
+      "target": [
+       0,
+       3.4,
+       -8.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "29_inside",
+   "cue": 63,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [],
+   "camera": {
+    "fov": 52,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       8.5,
+       -2.5
+      ],
+      "target": [
+       0,
+       2.6,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.7,
+       8.146,
+       -2.83
+      ],
+      "target": [
+       0,
+       2.6,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "splash",
+     "at": 2
+    },
+    {
+     "type": "drip",
+     "at": 20,
+     "gain": -6
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "30_try",
+   "cue": 65,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.2,
+      -1
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 66,
+       "v": "hollowShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "runLeaning",
+       "at": -100
+      }
+     ],
+     "to": [
+      -0.8,
+      -6.6
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       5,
+       5.0,
+       8.5
+      ],
+      "target": [
+       -2.2,
+       3.6,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.2,
+       4.8,
+       2
+      ],
+      "target": [
+       -2.2,
+       3.6,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 60,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "31_laughing",
+   "cue": 67,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0,
+      -5.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 69,
+       "v": "hollowShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "word": 0
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.0,
+       4.4,
+       6.6
+      ],
+      "target": [
+       0,
+       3.9,
+       -5.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.92,
+       4.2700000000000005,
+       3.4799999999999995
+      ],
+      "target": [
+       0,
+       3.9,
+       -5.4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 11,
+     "area": [
+      -11,
+      -2,
+      -5,
+      -14
+     ],
+     "facing": 90,
+     "mood": "cheer",
+     "cheer": 0.8,
+     "seed": 31
+    },
+    {
+     "palette": "fire",
+     "count": 11,
+     "area": [
+      5,
+      -2,
+      11,
+      -14
+     ],
+     "facing": 270,
+     "mood": "cheer",
+     "cheer": 0.8,
+     "seed": 32
+    },
+    {
+     "palette": "fire",
+     "count": 12,
+     "area": [
+      -8,
+      -13,
+      8,
+      -19
+     ],
+     "facing": 0,
+     "mood": "cheer",
+     "cheer": 0.8,
+     "seed": 33
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -4
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "32_said2",
+   "cue": 70,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      0,
+      -5.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.4,
+       4.8,
+       2.5
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.6159999999999999,
+       4.794,
+       2.02
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 30,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "at": 0,
+     "dur": "shot",
+     "gain": -9
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "33_dont",
+   "cue": 71,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "elder",
+     "pos": [
+      0,
+      -5.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 73,
+       "v": "smug"
+      }
+     ],
+     "talk": [
+      71,
+      80
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.0,
+       4.8,
+       2.5
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.64,
+       4.794,
+       2.02
+      ],
+      "target": [
+       0,
+       4.7,
+       -5.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 10,
+     "area": [
+      -7,
+      -9,
+      7,
+      -16
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 35
+    }
+   ],
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "34_closing",
+   "cue": 76,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0,
+      3
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.0,
+       5.2,
+       14
+      ],
+      "target": [
+       0,
+       4.4,
+       3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.1440000000000001,
+       5.1376,
+       13.142
+      ],
+      "target": [
+       0,
+       4.4,
+       3
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 60,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 26,
+     "area": [
+      -8,
+      -14,
+      8,
+      -6
+     ],
+     "facing": 0,
+     "mood": "stunned",
+     "cheer": 0.0,
+     "seed": 37,
+     "walk": 0.9,
+     "speed": 0.1,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "gain": -3
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "35_anything",
+   "cue": 79,
+   "set": "fireCourtyard",
+   "setParams": {
+    "carpet": null
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "sky": {
+     "top": "#04060f",
+     "horizon": "#1d2745",
+     "gradientHeight": 0.55,
+     "haze": "#2a3558",
+     "hazeHeight": 0.08,
+     "cloudLight": "#34406a",
+     "cloudDark": "#0b1020",
+     "cloudCover": 0.45,
+     "cloudScale": 1.2,
+     "cloudSeed": 9
+    },
+    "fog": {
+     "color": "#1a2240",
+     "density": 0.0075
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#4a5a98",
+      "ground": "#10131f",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#ffb98a",
+      "intensity": 1.7,
+      "from": [
+       0.3,
+       0.5,
+       0.85
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.0,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 80,
+       "v": "hollowShock"
+      }
+     ],
+     "contactShadow": 0.9
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.4,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -1.0,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.26399999999999996,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -1.0,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        1.2,
+        -8.0
+       ],
+       "size": [
+        3.4,
+        2.4
+       ],
+       "color": "#6b6a70"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.4,
+        -8.0
+       ],
+       "size": [
+        3.7,
+        0.25
+       ],
+       "color": "#85848c"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.56,
+        -8.0
+       ],
+       "size": [
+        2.6,
+        0.06
+       ],
+       "color": "#010206"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.4,
+        4.6,
+        -8.0
+       ],
+       "size": [
+        0.5,
+        6.8,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        0.0,
+        8.1,
+        -8.0
+       ],
+       "size": [
+        7.4,
+        0.5,
+        0.5
+       ],
+       "color": "#4a3626"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        4.6,
+        0.6,
+        -6.8
+       ],
+       "size": [
+        0.7,
+        1.2
+       ],
+       "color": "#7a5a3a"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser_burst",
+     "at": 0,
+     "lead": 2.31
+    },
+    {
+     "type": "fire",
+     "at": 0,
+     "dur": "shot",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "36_morning",
+   "cue": 81,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "PEACH_HIGHKEY",
+   "lookOverrides": {
+    "sky": {
+     "top": "#7886c8",
+     "horizon": "#ffb98a",
+     "gradientHeight": 0.5,
+     "haze": "#f6c8a8",
+     "hazeHeight": 0.07,
+     "cloudLight": "#ffd9b8",
+     "cloudDark": "#9a86b0",
+     "cloudCover": 0.4,
+     "cloudScale": 1.1,
+     "cloudSeed": 8
+    },
+    "fog": {
+     "color": "#f0c8b0",
+     "density": 0.0052
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#f4d8c8",
+      "ground": "#8a7060",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#ffc28a",
+      "intensity": 2.0,
+      "from": [
+       0.8,
+       0.3,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       5,
+       9,
+       16
+      ],
+      "target": [
+       -8,
+       4.6,
+       -10
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       5,
+       9,
+       16
+      ],
+      "target": [
+       0,
+       4.6,
+       -10
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.325,
+       8.142,
+       10.93
+      ],
+      "target": [
+       0,
+       4.6,
+       -10
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 18,
+     "area": [
+      -8,
+      -10,
+      8,
+      -30
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 41
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    },
+    {
+     "type": "pop_soft_in",
+     "at": 3
+    },
+    {
+     "type": "whoosh_air",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "37_among",
+   "cue": 83,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "PEACH_HIGHKEY",
+   "lookOverrides": {
+    "sky": {
+     "top": "#7886c8",
+     "horizon": "#ffb98a",
+     "gradientHeight": 0.5,
+     "haze": "#f6c8a8",
+     "hazeHeight": 0.07,
+     "cloudLight": "#ffd9b8",
+     "cloudDark": "#9a86b0",
+     "cloudCover": 0.4,
+     "cloudScale": 1.1,
+     "cloudSeed": 8
+    },
+    "fog": {
+     "color": "#f0c8b0",
+     "density": 0.0052
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#f4d8c8",
+      "ground": "#8a7060",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#ffc28a",
+      "intensity": 2.0,
+      "from": [
+       0.8,
+       0.3,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 84,
+       "v": "happyArcs"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "hostMan",
+     "pos": [
+      2.8,
+      -3.6
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 85,
+       "v": "dotSmile"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "hostWoman",
+     "pos": [
+      -2.8,
+      -3.8
+     ],
+     "yaw": 160,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 85,
+       "v": "happyArcs"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.0,
+       4.4,
+       8
+      ],
+      "target": [
+       0,
+       3.9,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.92,
+       4.2700000000000005,
+       4.88
+      ],
+      "target": [
+       0,
+       3.9,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 28,
+     "area": [
+      -8,
+      -8,
+      8,
+      -30
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 43
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "38_noshadow",
+   "cue": 87,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "PEACH_HIGHKEY",
+   "lookOverrides": {
+    "sky": {
+     "top": "#7886c8",
+     "horizon": "#ffb98a",
+     "gradientHeight": 0.5,
+     "haze": "#f6c8a8",
+     "hazeHeight": 0.07,
+     "cloudLight": "#ffd9b8",
+     "cloudDark": "#9a86b0",
+     "cloudCover": 0.4,
+     "cloudScale": 1.1,
+     "cloudSeed": 8
+    },
+    "fog": {
+     "color": "#f0c8b0",
+     "density": 0.0052
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#f4d8c8",
+      "ground": "#8a7060",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#ffc28a",
+      "intensity": 2.0,
+      "from": [
+       0.8,
+       0.3,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      }
+     ],
+     "contactShadow": 0
+    },
+    {
+     "character": "elder",
+     "pos": [
+      1.4,
+      -4.3
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.4,
+       1.2,
+       4.2
+      ],
+      "target": [
+       0.1,
+       1.3,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.635,
+       1.205,
+       3.79
+      ],
+      "target": [
+       0.1,
+       1.3,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "fire",
+     "count": 14,
+     "area": [
+      -8,
+      -9,
+      8,
+      -22
+     ],
+     "facing": 0,
+     "mood": "calm",
+     "cheer": 0.0,
+     "seed": 45
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "camera_shutter",
+     "at": 0,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "39_end",
+   "cue": 89,
+   "set": "waterStreet",
+   "setParams": {
+    "ground": {
+     "stone": "#dcc298",
+     "stoneDark": "#b9996a",
+     "gap": "#8a7050"
+    },
+    "houses": {
+     "sides": [
+      "left",
+      "right"
+     ],
+     "x": 17,
+     "rightX": 17,
+     "wall": "#e6d3ac",
+     "wallDark": "#c8ad80",
+     "roofColor": "#a8704a",
+     "roofDark": "#80502f",
+     "window": "#3a3228",
+     "windowLit": "#ffd9a0",
+     "lit": 0.0,
+     "trim": "#f4e8c8"
+    }
+   },
+   "look": "PEACH_HIGHKEY",
+   "lookOverrides": {
+    "sky": {
+     "top": "#7886c8",
+     "horizon": "#ffb98a",
+     "gradientHeight": 0.5,
+     "haze": "#f6c8a8",
+     "hazeHeight": 0.07,
+     "cloudLight": "#ffd9b8",
+     "cloudDark": "#9a86b0",
+     "cloudCover": 0.4,
+     "cloudScale": 1.1,
+     "cloudSeed": 8
+    },
+    "fog": {
+     "color": "#f0c8b0",
+     "density": 0.0052
+    },
+    "lights": {
+     "hemi": {
+      "sky": "#f4d8c8",
+      "ground": "#8a7060",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#ffc28a",
+      "intensity": 2.0,
+      "from": [
+       0.8,
+       0.3,
+       0.5
+      ],
+      "shadow": false
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2,
+      -4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 89,
+       "v": "blank"
+      }
+     ],
+     "contactShadow": 0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.2,
+       4.8,
+       4.0
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.548,
+       4.794,
+       3.52
+      ],
+      "target": [
+       -2,
+       4.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 60,
+      "ampDeg": [
+       0.25,
+       0.35
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        2.2,
+        -9
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.4,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.6,
+        1.1,
+        -9
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.5,
+        5.2,
+        -9
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#b8602a"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        2.2,
+        -15
+       ],
+       "size": [
+        4.4,
+        0.4,
+        2.2
+       ],
+       "color": "#8a6038"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        5.9,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        9.7,
+        1.1,
+        -15
+       ],
+       "size": [
+        0.3,
+        2.2,
+        0.3
+       ],
+       "color": "#5a3c22"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        7.8,
+        5.2,
+        -15
+       ],
+       "size": [
+        5.2,
+        0.3,
+        3.0
+       ],
+       "color": "#2a7a8a"
+      }
+     ]
+    }
+   ],
+   "sound": "hit"
+  }
+ ]
+}
