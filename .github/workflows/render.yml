@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir -p out
           npx remotion render src/index.ts Final out/knock.mp4 \
-            --props=projects/knock/final.json \
+            --props=./projects/knock/final.json \
             --gl=swangle \
             --crf=16 \
             --concurrency=2 \
